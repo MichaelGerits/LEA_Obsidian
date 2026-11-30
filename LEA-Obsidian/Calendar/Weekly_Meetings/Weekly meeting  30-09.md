@@ -15,6 +15,22 @@ attendees:
 
 ## Updates
 - **Q&A with the board**
+	- where are the fees going? -> 
+		- administartive costs and general,
+		- upkeep of the basement and soceity
+		- insurance
+	- FAST:
+		- is lambach money, given to LEA, other teams can't use it
+		- membership money gets prioritised to other teams
+	- not an actual dreamteam, only insurance
+	- membership is every month
+	- current insurance: around 2000eur
+	- why has membership gone up?
+		- second insurance package
+	- who's covered?
+		- everyone for personal injuries
+		- pilots for other liability
+
 - **flight day**
 	- 11th of december(14:30 - 16:30)
 		- Marinevliegkamp 356, 2236 ZZ Katwijk aan Zee
