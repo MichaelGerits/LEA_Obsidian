@@ -1,7 +1,7 @@
 ---
 When: 2026-11-30T18:00:00
 event type: Weekly_Meetings
-Place:
+Place: Orion
 Department:
   - Aerodynamics
   - Structures
@@ -14,12 +14,23 @@ attendees:
 
 
 ## Updates
-- flight day
-	- 11th of december
+- **Q&A with the board**
+- **flight day**
+	- 11th of december(14:30 - 16:30)
+		- Marinevliegkamp 356, 2236 ZZ Katwijk aan Zee
 	- transport
 	- 68 euro/2h
-	- NEED PLAN set up
-- new obsidian hub
+		- split by altitude
+	- <mark style="background:#b1ffff">flight plan to be made</mark>
+	- update our pilot
+	
+- **new obsidian hub**
+	- need to invite you to the repo
+	- make sure you have git set up on your computer
+	- copy the ssh key : [MichaelGerits/LEA_Obsidian: git repo for the LEA obsidian vault for project management](https://github.com/MichaelGerits/LEA_Obsidian)
+	- clone into whatever folder you like
+	- install obsidian
+	- open existing vault (the folder that you cloned)
 - 
 	### Structure update
 	- 
@@ -27,13 +38,17 @@ attendees:
 	- check all the azssumpptionss
 	- rewrite code accordig to n2 chart
 	- sensitivity sweep on glob_parameters and assump
-	- 
+	- <mark style="background:#b1ffff">digitize new diagrams</mark>
+		- what needs and outputs what
+		- share with the rest of the team
 	### manufacturing updates
 	- 
 
 ## Discussion points
-
-- 
+- Worksessions
+- documentation:
+	- for files we will keep the sharepoint
+	- After every worksession i want a quick piece of text on what happened in the calender note in the obsidian
 
 ## Last week's action points
 
