@@ -49,7 +49,11 @@ attendees:
 	- open existing vault (the folder that you cloned)
 - 
 	### Structure update
-	- 
+	- finalised setting the dimensions
+	- added positioning pins to the front wings
+	- spar diameter has been decreased
+	- ready to testprint
+		- will serve asa spar clamp test
 	### simulation update
 	- check all the azssumpptionss
 	- rewrite code accordig to n2 chart
@@ -57,11 +61,30 @@ attendees:
 	- <mark style="background:#b1ffff">digitize new diagrams</mark>
 		- what needs and outputs what
 		- share with the rest of the team
+	- pyfoam onits ownis unfeasible
+		- VLM and converged design to CFD to get drag and lift
 	### manufacturing updates
-	- 
+	- tolerance test from structure is not possible
+	- tolerance tests for m2 and m3
+	- assembly is not finalised
+	- are fasteners accesible
+	- to get print ready
+		- non M2,M3 holes, fixtolerances
+			- fix or more tolerance tests
+		- we do not have the carbon rod!!!
+			- how and when is it being cut
+		- crossreference available fasteners
+		- BOM
+		- accesibility
+		- which holes need heat inserts
+		- update on new components from gunjan needed
+		- motor wires taken into account?
 
 ## Discussion points
 - Worksessions
+	- wednesday: 5:00 manufacturing and structures get through the list
+	- wednesday: 16:00 - 17:30 simulations (diagrams and planning )
+	- friday 11:00 - 14:00 simulations + systems(flightplan)
 - documentation:
 	- for files we will keep the sharepoint
 	- After every worksession i want a quick piece of text on what happened in the calender note in the obsidian
