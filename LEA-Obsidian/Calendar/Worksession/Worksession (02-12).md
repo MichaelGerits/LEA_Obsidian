@@ -15,7 +15,7 @@ Tasks: []
 ---
 ## Content overview
 
-
+the worksession is geared towards
 
 ## ToDos
 
