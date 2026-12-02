@@ -3,7 +3,7 @@
 
 All project files live here:
 
-[LEA Sharepoint](https://tud365.sharepoint.com/sites/PrandtlAircraft/Gedeelde%20documenten/Forms/AllItems.aspx?id=%2Fsites%2FPrandtlAircraft%2FGedeelde%20documenten%2FGeneral&viewid=ca6bb475%2Db8b3%2D4212%2Da93c%2D47078d69cf89&p=true&ga=1 "LEA Sharepoint")
+[LEA Sharepoint]([General](https://tud365.sharepoint.com/:f:/s/PrandtlAircraft/IgC2Syqvz1gKQ7ytRHTTLb5OAckqSJbZCODENAS2NjbuHro?e=P6dCZ2))
 
 ## How to use it
 
