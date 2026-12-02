@@ -82,7 +82,7 @@ attendees:
 
 ## Discussion points
 - Worksessions
-	- wednesday: 5:00 manufacturing and structures get through the list
+	- wednesday: 17:00 manufacturing and structures get through the list
 	- wednesday: 16:00 - 17:30 simulations (diagrams and planning )
 	- friday 11:00 - 14:00 simulations + systems(flightplan)
 - documentation:
